@@ -33,6 +33,9 @@
 .view-toggle button + button { border-left:1px solid var(--line); }
 .view-toggle button.selected { background:var(--ink); color:#fff; }
 .controls select { min-width:175px; outline:0; }
+.source-picker { min-width:205px !important; }
+.model-picker { min-width:180px; max-width:250px; border:1px solid var(--line); background:#fff; padding:8px; color:var(--ink); font-size:11px; }
+.estimate-row .model-picker { align-self:end; }
 .table-wrap td:nth-child(2) code { max-width:190px; overflow:hidden; text-overflow:ellipsis; }
 .table-wrap td:nth-child(7) { white-space:normal; min-width:160px; color:#7d8881; }
 @media(max-width:850px) { .view-toggle { min-height:42px; } .view-toggle button { padding:0 12px; } }
